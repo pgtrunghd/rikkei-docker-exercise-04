@@ -1,0 +1,26 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.14)
+
+2026-11-28T22:18:58.733+07:00  INFO 55991 --- [user-service] [           main] vn.rikkei.UserServiceApplication         : Starting UserServiceApplication v0.0.1-SNAPSHOT using Java 21.0.11 with PID 55991 (/Users/phamgiatrung/IdeaProjects/rikkei-docker-exercise-02/build/libs/user-service-0.0.1-SNAPSHOT.jar started by phamgiatrung in /Users/phamgiatrung/IdeaProjects)
+2026-11-28T22:18:58.734+07:00  INFO 55991 --- [user-service] [           main] vn.rikkei.UserServiceApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-11-28T22:18:59.152+07:00  INFO 55991 --- [user-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8083 (http)
+2026-11-28T22:18:59.158+07:00  INFO 55991 --- [user-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-28T22:18:59.159+07:00  INFO 55991 --- [user-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-11-28T22:18:59.173+07:00  INFO 55991 --- [user-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-11-28T22:18:59.174+07:00  INFO 55991 --- [user-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 424 ms
+2026-11-28T22:18:59.326+07:00  INFO 55991 --- [user-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8083 (http) with context path '/'
+2026-11-28T22:18:59.335+07:00  INFO 55991 --- [user-service] [           main] vn.rikkei.UserServiceApplication         : Started UserServiceApplication in 0.761 seconds (process running for 1.007)
+2026-11-28T22:18:59.337+07:00  INFO 55991 --- [user-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-28T22:18:59.423+07:00  INFO 55991 --- [user-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4293e066
+2026-11-28T22:18:59.423+07:00  INFO 55991 --- [user-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-11-28T22:18:59.430+07:00  INFO 55991 --- [user-service] [           main] vn.rikkei.UserServiceApplication         : Database connection verified: {database=postgres, username=postgres}
+2026-11-28T22:19:09.045+07:00  INFO 55991 --- [user-service] [nio-8083-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-28T22:19:09.045+07:00  INFO 55991 --- [user-service] [nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-28T22:19:09.046+07:00  INFO 55991 --- [user-service] [nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms

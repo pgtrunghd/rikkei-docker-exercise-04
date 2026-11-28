@@ -1,0 +1,32 @@
+2026-11-28 15:18:51.468 UTC [1] LOG:  received SIGHUP, reloading configuration files
+2026-11-28 15:18:51.469 UTC [1] LOG:  parameter "log_connections" changed to "on"
+2026-11-28 15:18:59.355 UTC [200] LOG:  connection received: host=192.168.65.1 port=50447
+2026-11-28 15:18:59.399 UTC [200] LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:100)
+2026-11-28 15:18:59.399 UTC [200] LOG:  connection authorized: user=postgres database=postgres
+2026-11-28 15:18:59.530 UTC [201] LOG:  connection received: host=192.168.65.1 port=36901
+2026-11-28 15:18:59.546 UTC [201] LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:100)
+2026-11-28 15:18:59.546 UTC [201] LOG:  connection authorized: user=postgres database=postgres
+2026-11-28 15:18:59.587 UTC [202] LOG:  connection received: host=192.168.65.1 port=65380
+2026-11-28 15:18:59.598 UTC [202] LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:100)
+2026-11-28 15:18:59.598 UTC [202] LOG:  connection authorized: user=postgres database=postgres
+2026-11-28 15:18:59.638 UTC [203] LOG:  connection received: host=192.168.65.1 port=49377
+2026-11-28 15:18:59.643 UTC [203] LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:100)
+2026-11-28 15:18:59.643 UTC [203] LOG:  connection authorized: user=postgres database=postgres
+2026-11-28 15:18:59.684 UTC [204] LOG:  connection received: host=192.168.65.1 port=20757
+2026-11-28 15:18:59.689 UTC [204] LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:100)
+2026-11-28 15:18:59.689 UTC [204] LOG:  connection authorized: user=postgres database=postgres
+2026-11-28 15:18:59.729 UTC [205] LOG:  connection received: host=192.168.65.1 port=29164
+2026-11-28 15:18:59.734 UTC [205] LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:100)
+2026-11-28 15:18:59.734 UTC [205] LOG:  connection authorized: user=postgres database=postgres
+2026-11-28 15:18:59.769 UTC [206] LOG:  connection received: host=192.168.65.1 port=25977
+2026-11-28 15:18:59.774 UTC [206] LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:100)
+2026-11-28 15:18:59.774 UTC [206] LOG:  connection authorized: user=postgres database=postgres
+2026-11-28 15:18:59.810 UTC [207] LOG:  connection received: host=192.168.65.1 port=35419
+2026-11-28 15:18:59.815 UTC [207] LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:100)
+2026-11-28 15:18:59.815 UTC [207] LOG:  connection authorized: user=postgres database=postgres
+2026-11-28 15:18:59.855 UTC [208] LOG:  connection received: host=192.168.65.1 port=32237
+2026-11-28 15:18:59.859 UTC [208] LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:100)
+2026-11-28 15:18:59.859 UTC [208] LOG:  connection authorized: user=postgres database=postgres
+2026-11-28 15:18:59.899 UTC [209] LOG:  connection received: host=192.168.65.1 port=33574
+2026-11-28 15:18:59.903 UTC [209] LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:100)
+2026-11-28 15:18:59.903 UTC [209] LOG:  connection authorized: user=postgres database=postgres
