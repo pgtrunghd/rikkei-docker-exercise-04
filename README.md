@@ -50,4 +50,4 @@ Nhấn Ctrl+C để dừng theo dõi log; container vẫn hoạt động. Đã d
 
 ## Ảnh nộp bài
 
-Còn cần ảnh terminal đang stream log: `homework/session_02/exercise_04/postgres_logs.png`. Chạy `bash watch-logs.sh` để thấy các dòng tiếp nhận kết nối và chụp ảnh. Công cụ không truy cập được ứng dụng Terminal nên ảnh chưa được thêm.
+![Log tiếp nhận kết nối PostgreSQL theo thời gian thực](homework/session_02/exercise_04/postgres_logs.png)
